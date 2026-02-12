@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-ssr
+*.local
+.npmrc
+.DS_Store
+coverage
